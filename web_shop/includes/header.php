@@ -9,7 +9,7 @@
 <body>
     <div id="container">
         <div id="header">
-            <h1>MagicalMarket</h1>
+            <a href="index.php"><h1>MagicalMarket</h1></a>
             <ul id="menu">
                 <li><a href="index.php">Producten</a></li>
                 <li><a href="#">Over ons</a></li>

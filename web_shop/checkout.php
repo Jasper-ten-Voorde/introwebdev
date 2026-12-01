@@ -8,7 +8,7 @@
 </head>
 <body>
     <h1>Checkout</h1>
-    <a href="index.html"><h3>Home</h3></a>
+    <a href="index.php"><h3>Home</h3></a>
     <a href="javascript:history.back();"><h3>back</h3></a>
     <form class="formulier">
            

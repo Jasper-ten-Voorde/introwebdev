@@ -69,7 +69,8 @@
             <input type="checkbox" id="terms" name="terms" required>
         </div>
 
-        <input type="submit" value="Place order" class="knop">
+      <input type="submit" value="Place order" class="knop">
+
 
 
 

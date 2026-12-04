@@ -67,12 +67,12 @@ $product = $stmt->fetch();
 
         <div class="veld vinkje">
             
-            <label for="terms">Do you agree with the <a href="terms.html">Terms & Conditions</a></label>
+            <label for="terms">Do you agree with the <a href="terms.php">Terms & Conditions</a></label>
             <input type="checkbox" id="terms" name="terms" required>
         </div>
         
      <input type="submit" value="Place order" class="knop">
-     
+
      <div class="veld">
          <input type="hidden" name="product_id" value="<?php echo$product['id']; ?>">
         </div>

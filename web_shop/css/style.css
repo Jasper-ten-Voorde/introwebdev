@@ -1,5 +1,5 @@
 
-/* style for the products */
+/* header and footer */
 #header a{
   text-decoration: none;
   -webkit-text-fill-color: black;
@@ -30,6 +30,8 @@
   display: flex;
   gap: 20px;
 }
+
+/* style for the products */
 .products a{
    text-decoration: none;
   -webkit-text-fill-color: black;
@@ -67,9 +69,9 @@
 }
 /* when smaller column direction changes */
 @media (max-width: 600px) {
-/* .products {
+.products {
     grid-template-columns: auto auto;
-} */
+}
 }
 
 /* background images */
@@ -99,7 +101,7 @@ h3{
   font-family: 'Fantasy', 'Papyrus';
 }
 
-
+/* the buy button and its animation */
 .btn{
  padding: 10px 20px;
  margin: 10px;
@@ -135,7 +137,7 @@ h3{
   grid-template-columns: auto auto;
   gap: 8px;
 }
-
+/* positions of the formulier */
 .veld {
     margin-bottom: 15px;
 }
@@ -163,4 +165,5 @@ h3{
 .vinkje input {
     width: auto;
 }
+
 

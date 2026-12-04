@@ -53,6 +53,6 @@ Viewer: Wait, but what about the rest of it?
 Ooftroop: I'm drawing it out… for suspense. And this is a lot to cover. But pretend it's only for suspense!
 Viewer: But- but what about Ferdinand von-
 Ooftroop: Don't worry about him, I'm sure he won't do anything crazy before this is all done.</p>
-<a href="checkout.html"><h3>Done</h3></a>
+<a href="javascript:history.back();"><h3>Done</h3></a>
 </body>
 </html>

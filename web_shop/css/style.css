@@ -1,6 +1,6 @@
 
 /* style for the products */
-a{
+#header a{
   text-decoration: none;
   -webkit-text-fill-color: black;
 }
@@ -30,7 +30,10 @@ a{
   display: flex;
   gap: 20px;
 }
-
+.products a{
+   text-decoration: none;
+  -webkit-text-fill-color: black;
+}
 .products {
     
     display: grid;
@@ -39,9 +42,7 @@ a{
     justify-content: space-between;
     
 }
-.pro a{
-  text-decoration: none;
-}
+
 .pro {
   
   background-color: white;
@@ -98,7 +99,7 @@ h3{
   font-family: 'Fantasy', 'Papyrus';
 }
 
-ton all pages */
+
 .btn{
  padding: 10px 20px;
  margin: 10px;
@@ -113,6 +114,7 @@ ton all pages */
 
 .btn:hover{
   background-color: blue;
+ 
 }
 
 @keyframes pulse {
@@ -127,4 +129,38 @@ ton all pages */
   }
 }
 
+.formulier {
+  max-width: 400px;
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 8px;
+}
+
+.veld {
+    margin-bottom: 15px;
+}
+
+.veld label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.veld input,
+.veld select {
+    width: 200px;
+    padding: 8px;
+    border: 1px solid #cccccc;
+    font-size: 16px;
+}
+
+.vinkje {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.vinkje input {
+    width: auto;
+}
 

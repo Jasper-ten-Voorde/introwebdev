@@ -1,19 +1,21 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Checkout</title>
-    <link rel="stylesheet" href="checkout.css">
-</head>
+<?php
+include "includes/db.php";
+$id = $_GET['id'] ?? 0;
+$stmt = $pdo->prepare("SELECT * FROM producten WHERE id = ?");
+$stmt->execute([$id]);
+$product = $stmt->fetch();
+?>
+<?php include "includes/header.php"; ?>
 <body>
+   
     <h1>Checkout</h1>
-    <a href="index.php"><h3>Home</h3></a>
+    <h2>Bestellen: <?php echo $product['naam']; ?></h2>
     <a href="javascript:history.back();"><h3>back</h3></a>
-    <form class="formulier">
+    <form action="bedankt.php" method="post" class="formulier">
            
-        </form>
-
+        
+        
+        
         <div class="veld">
             <label for="voornaam">First name</label>
             <input type="text" id="voornaam" name="voornaam" required>
@@ -68,9 +70,13 @@
             <label for="terms">Do you agree with the <a href="terms.html">Terms & Conditions</a></label>
             <input type="checkbox" id="terms" name="terms" required>
         </div>
-
-      <input type="submit" value="Place order" class="knop">
-
+        
+     <input type="submit" value="Place order" class="knop">
+     
+     <div class="veld">
+         <input type="hidden" name="product_id" value="<?php echo$product['id']; ?>">
+        </div>
+    </form>
 
 
 

@@ -11,8 +11,9 @@
         <div id="header">
             <a href="index.php"><h1>MagicalMarket</h1></a>
             <ul id="menu">
+                <li><a href="index.php">Home</a></li>
                 <li><a href="index.php">Producten</a></li>
-                <li><a href="#">Over ons</a></li>
+                <li><a href="terms.php">Terms & conditions</a></li>
                 <li><a href="#">Contact</a></li>
             </ul>
         </div> <!-- einde header -->
